@@ -1,0 +1,22 @@
+{
+  "name": "Generic Acceptance criteria Generator",
+  "description": "Record browser interactions, generate Playwright scripts and draft acceptance criteria including edge and functional cases.",
+  "version": "1.0.0",
+  "manifest_version": 3,
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "action": {
+    "default_title": "Playwright Recorder",
+    "default_popup": "popup.html"
+  }
+}
